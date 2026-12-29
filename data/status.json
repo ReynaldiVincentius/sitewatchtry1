@@ -4,46 +4,6 @@
       "url": "https://github.com",
       "name": "GitHub",
       "statusCode": 200,
-      "responseTimeMs": 157,
-      "status": "UP",
-      "timestamp": "2026-11-24T12:15:20.517Z"
-    },
-    {
-      "url": "https://www.google.com",
-      "name": "Google",
-      "statusCode": 200,
-      "responseTimeMs": 99,
-      "status": "UP",
-      "timestamp": "2026-11-24T12:15:20.617Z"
-    },
-    {
-      "url": "https://www.wikipedia.org",
-      "name": "Wikipedia",
-      "statusCode": 200,
-      "responseTimeMs": 131,
-      "status": "UP",
-      "timestamp": "2026-11-24T12:15:20.748Z"
-    },
-    {
-      "url": "https://www.cloudflare.com",
-      "name": "Cloudflare",
-      "statusCode": 200,
-      "responseTimeMs": 267,
-      "status": "UP",
-      "timestamp": "2026-11-24T12:15:21.015Z"
-    },
-    {
-      "url": "https://www.mozilla.org",
-      "name": "Mozilla",
-      "statusCode": 200,
-      "responseTimeMs": 42,
-      "status": "UP",
-      "timestamp": "2026-11-24T12:15:21.057Z"
-    },
-    {
-      "url": "https://github.com",
-      "name": "GitHub",
-      "statusCode": 200,
       "responseTimeMs": 83,
       "status": "UP",
       "timestamp": "2026-11-24T22:41:39.388Z"
@@ -3999,7 +3959,47 @@
       "responseTimeMs": 134,
       "status": "UP",
       "timestamp": "2026-12-28T21:01:22.428Z"
+    },
+    {
+      "url": "https://github.com",
+      "name": "GitHub",
+      "statusCode": 200,
+      "responseTimeMs": 143,
+      "status": "UP",
+      "timestamp": "2026-12-29T03:55:34.296Z"
+    },
+    {
+      "url": "https://www.google.com",
+      "name": "Google",
+      "statusCode": 200,
+      "responseTimeMs": 97,
+      "status": "UP",
+      "timestamp": "2026-12-29T03:55:34.394Z"
+    },
+    {
+      "url": "https://www.wikipedia.org",
+      "name": "Wikipedia",
+      "statusCode": 200,
+      "responseTimeMs": 130,
+      "status": "UP",
+      "timestamp": "2026-12-29T03:55:34.525Z"
+    },
+    {
+      "url": "https://www.cloudflare.com",
+      "name": "Cloudflare",
+      "statusCode": 200,
+      "responseTimeMs": 76,
+      "status": "UP",
+      "timestamp": "2026-12-29T03:55:34.601Z"
+    },
+    {
+      "url": "https://www.mozilla.org",
+      "name": "Mozilla",
+      "statusCode": 200,
+      "responseTimeMs": 67,
+      "status": "UP",
+      "timestamp": "2026-12-29T03:55:34.668Z"
     }
   ],
-  "lastUpdated": "2026-12-28T21:01:22.429Z"
+  "lastUpdated": "2026-12-29T03:55:34.669Z"
 }
